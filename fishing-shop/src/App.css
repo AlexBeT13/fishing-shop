@@ -1,0 +1,409 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f3f4f6;
+  color: #1f2937;
+}
+
+button {
+  font-family: inherit;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+.header {
+  height: 84px;
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 28px;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 800;
+  color: #1f3b5b;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nav button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  color: #111827;
+  padding: 8px 10px;
+  border-radius: 8px;
+}
+
+.nav button:hover {
+  background: #f3f4f6;
+}
+
+.searchBox {
+  display: flex;
+  gap: 10px;
+}
+
+.searchBox input {
+  width: 220px;
+  height: 40px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  padding: 0 12px;
+  font-size: 14px;
+  background: #fff;
+  color: #111827;
+}
+
+.searchBox button {
+  height: 40px;
+  padding: 0 16px;
+  border: 1px solid #1f9d84;
+  background: #ffffff;
+  color: #1f9d84;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.searchBox button:hover {
+  background: #ecfdf5;
+}
+
+.layout {
+  display: flex;
+  min-height: calc(100vh - 84px);
+}
+
+.sidebar {
+  width: 260px;
+  background: #ffffff;
+  border-right: 1px solid #e5e7eb;
+  padding: 28px 18px;
+}
+
+.sidebar h2 {
+  margin: 0 0 18px;
+  font-size: 18px;
+  color: #1f2937;
+}
+
+.categoryList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.categoryList li {
+  padding: 10px 8px;
+  cursor: pointer;
+  color: #4b5563;
+  border-radius: 8px;
+  margin-bottom: 4px;
+}
+
+.categoryList li:hover {
+  background: #f9fafb;
+}
+
+.activeCategory {
+  background: #eef6ff;
+  color: #1d4ed8 !important;
+  font-weight: 700;
+}
+
+.resetBtn {
+  width: 100%;
+  margin-top: 24px;
+  height: 46px;
+  border: none;
+  border-radius: 10px;
+  background: #111827;
+  color: #ffffff;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.content {
+  flex: 1;
+  padding: 24px;
+}
+
+.pageTitle {
+  margin: 0 0 20px;
+  font-size: 28px;
+  color: #111827;
+}
+
+.productsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 22px;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 14px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.cardImage {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 12px;
+  display: block;
+}
+
+.cardTitle {
+  margin: 14px 0 10px;
+  font-size: 18px;
+  line-height: 1.3;
+  color: #1f2937;
+  min-height: 48px;
+}
+
+.stars {
+  color: #f59e0b;
+  margin-bottom: 10px;
+  letter-spacing: 2px;
+}
+
+.price {
+  margin: 0 0 14px;
+  font-size: 30px;
+  font-weight: 800;
+  color: #111827;
+}
+
+.cardBottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.favBtn {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  background: #ffffff;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.buyBtn {
+  flex: 1;
+  height: 42px;
+  border: none;
+  border-radius: 10px;
+  background: #10b981;
+  color: #ffffff;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.buyBtn:hover,
+.mainBtn:hover,
+.deleteBtn:hover {
+  opacity: 0.92;
+}
+
+.box {
+  max-width: 760px;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+  overflow: visible;
+}
+
+.box h2 {
+  margin-top: 0;
+}
+
+.mainBtn {
+  margin-top: 14px;
+  height: 42px;
+  padding: 0 18px;
+  border: none;
+  border-radius: 10px;
+  background: #10b981;
+  color: white;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.mainBtn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.cartItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.cartItemTitle {
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.cartItemPrice {
+  color: #4b5563;
+}
+
+.deleteBtn {
+  height: 40px;
+  padding: 0 14px;
+  border: none;
+  border-radius: 10px;
+  background: #ef4444;
+  color: white;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.total {
+  margin-top: 20px;
+  font-size: 24px;
+  color: #111827;
+}
+
+.checkoutBox {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  overflow: visible;
+}
+
+.checkoutBox h3 {
+  margin: 6px 0;
+  font-size: 20px;
+  color: #111827;
+}
+
+.formRow {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.formRow input {
+  flex: 1;
+}
+
+.checkoutBox input {
+  width: 100%;
+  height: 44px;
+  padding: 0 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  font-size: 14px;
+  background: #ffffff;
+  color: #111827;
+}
+
+.checkoutBox input:focus {
+  outline: none;
+  border-color: #10b981;
+  box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.2);
+}
+
+.checkoutBox input:disabled {
+  background: #f3f4f6;
+  cursor: not-allowed;
+}
+
+.walletText {
+  margin: 0;
+  color: #374151;
+  word-break: break-all;
+}
+
+.selectWrap {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+}
+
+.dropdown {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  right: 0;
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.1);
+  z-index: 100;
+  max-height: 220px;
+  overflow-y: auto;
+}
+
+.dropdownItem {
+  padding: 12px;
+  cursor: pointer;
+  border-bottom: 1px solid #f3f4f6;
+  background: #ffffff;
+}
+
+.dropdownItem:last-child {
+  border-bottom: none;
+}
+
+.dropdownItem:hover {
+  background: #f9fafb;
+}
+
+@media (max-width: 900px) {
+  .layout {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid #e5e7eb;
+  }
+
+  .formRow {
+    flex-direction: column;
+  }
+
+  .header {
+    flex-wrap: wrap;
+    gap: 12px;
+    height: auto;
+    padding: 16px;
+  }
+
+  .searchBox {
+    width: 100%;
+  }
+
+  .searchBox input {
+    width: 100%;
+  }
+}
